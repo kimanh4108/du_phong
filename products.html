@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Điểm Cắm Trại & Thiết Kế Gói Lều | CHILL SPACE | MÂY & RỪNG</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Signika:wght@300..700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-forest py-3 sticky-top">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <img src="logo.jpg" alt="Logo Chill Space" class="brand-logo-img">
+                    <div class="brand-text-group">
+                        <span class="brand-main">CHILL SPACE</span>
+                        <span class="brand-sub">MÂY & RỪNG</span>
+                    </div>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav gap-lg-4 text-uppercase nav-menu-center">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">Câu chuyện</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="products.html">Điểm cắm trại</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#custom-package">Thiết kế gói lều</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="d-none d-lg-flex align-items-center gap-3">
+                    <a href="contact.html" class="text-white position-relative fs-5">
+                        <i class="bi bi-bag"></i>
+                        <span class="cart-badge" id="navOrderCount">0</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="py-5 bg-forest text-white text-center border-top border-secondary">
+        <div class="container py-2">
+            <span class="section-tag text-accent">Danh sách khu Glamping</span>
+            <h1 class="display-6 mt-2">Chọn Điểm Đến & Thiết Kế Gói Lều</h1>
+            <p class="text-white-50 mx-auto max-w-700 small mb-0">
+                Xem lịch trình gợi ý từng địa điểm hoặc tự phối hợp loại lều, bữa tối BBQ và hoạt động trải nghiệm theo ngân sách của bạn.
+            </p>
+        </div>
+    </section>
+
+    <!-- DANH SÁCH & BỘ LỌC ĐIỂM CẮM TRẠI -->
+    <section class="section-padding bg-cream">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4 pb-3 border-bottom">
+                <div class="d-flex flex-wrap gap-2" id="campFilterBtns">
+                    <button class="btn btn-forest px-3 filter-btn active" data-filter="all">Tất cả điểm đến</button>
+                    <button class="btn btn-outline-forest px-3 filter-btn" data-filter="san-may">Săn mây đỉnh núi</button>
+                    <button class="btn btn-outline-forest px-3 filter-btn" data-filter="rung-thong">Rừng thông & Đồi chè</button>
+                    <button class="btn btn-outline-forest px-3 filter-btn" data-filter="ven-ho">Ven hồ Trị An</button>
+                </div>
+                <div class="text-muted small">
+                    Đang hiển thị <strong id="campCount">4</strong> khu cắm trại
+                </div>
+            </div>
+
+            <!-- Danh sách render từ js/main.js -->
+            <div class="row g-4" id="campsiteList"></div>
+        </div>
+    </section>
+
+    <!-- TỰ THIẾT KẾ GÓI LỀU -->
+    <section class="section-padding bg-white" id="custom-package">
+        <div class="container">
+            <div class="text-center max-w-700 mx-auto mb-5">
+                <span class="section-tag">Tùy chỉnh linh hoạt</span>
+                <h2 class="section-title mt-2">Tự Thiết Kế Gói Cắm Trại</h2>
+                <p class="text-secondary small">Chọn loại lều và các hoạt động đi kèm — hình ảnh minh họa và bảng chi phí sẽ tự động cập nhật ngay bên phải.</p>
+            </div>
+
+            <div class="row g-4 align-items-start">
+                <!-- Cột tùy chọn bên trái -->
+                <div class="col-lg-7">
+                    <div class="p-4 p-md-5 rounded-2 bg-cream border">
+                        
+                        <h5 class="mb-3"><span class="badge bg-accent me-2">1</span>Chọn điểm đến & Thời gian</h5>
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-6">
+                                <label class="form-label small fw-semibold">Khu cắm trại</label>
+                                <select class="form-select" id="pkgLocation">
+                                    <option value="Tà Xùa Cloud Camp">Tà Xùa Cloud Camp (Sơn La)</option>
+                                    <option value="Lạc Dương Pine Valley">Lạc Dương Pine Valley (Đà Lạt)</option>
+                                    <option value="Bảo Lộc Misty Hill">Bảo Lộc Misty Hill (Lâm Đồng)</option>
+                                    <option value="Trị An Lakeside Retreat">Trị An Lakeside Retreat (Đồng Nai)</option>
+                                </select>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <label class="form-label small fw-semibold">Số đêm</label>
+                                <input type="number" class="form-control" id="pkgNights" value="1" min="1" max="7">
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <label class="form-label small fw-semibold">Số khách</label>
+                                <input type="number" class="form-control" id="pkgGuests" value="2" min="1" max="8">
+                            </div>
+                        </div>
+
+                        <h5 class="mb-3"><span class="badge bg-accent me-2">2</span>Chọn mẫu lều nghỉ</h5>
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-4">
+                                <input type="radio" class="btn-check tent-option" name="tentType" id="tentYurt"
+                                       value="1200000" data-name="Lều Mông Cổ (Yurt)"
+                                       data-img="images/tent-yurt.jpg"
+                                       data-desc="Không gian tròn rộng 28m², trần cao thoáng, giường King size và cửa sổ ngắm mây." checked>
+                                <label class="btn btn-outline-forest w-100 h-100 p-3 text-start rounded-2" for="tentYurt">
+                                    <div class="fw-bold">Lều Mông Cổ</div>
+                                    <div class="small opacity-75">28m² • 2–4 khách</div>
+                                    <div class="text-accent fw-bold mt-2">1.200.000đ/đêm</div>
+                                </label>
+                            </div>
+                            <div class="col-md-4">
+                                <input type="radio" class="btn-check tent-option" name="tentType" id="tentAframe"
+                                       value="950000" data-name="Lều Chữ A Gỗ Thông"
+                                       data-img="images/tent-aframe.jpg"
+                                       data-desc="Thiết kế mái gỗ chữ A ấm cúng, ban công riêng nhìn thẳng ra thung lũng thông.">
+                                <label class="btn btn-outline-forest w-100 h-100 p-3 text-start rounded-2" for="tentAframe">
+                                    <div class="fw-bold">Lều Chữ A</div>
+                                    <div class="small opacity-75">20m² • 2 khách</div>
+                                    <div class="text-accent fw-bold mt-2">950.000đ/đêm</div>
+                                </label>
+                            </div>
+                            <div class="col-md-4">
+                                <input type="radio" class="btn-check tent-option" name="tentType" id="tentBell"
+                                       value="800000" data-name="Lều Chuông Canvas"
+                                       data-img="images/tent-bell.jpg"
+                                       data-desc="Lều vải canvas cổ điển tối giản, gần gũi thiên nhiên, phù hợp nhóm bạn trẻ.">
+                                <label class="btn btn-outline-forest w-100 h-100 p-3 text-start rounded-2" for="tentBell">
+                                    <div class="fw-bold">Lều Chuông</div>
+                                    <div class="small opacity-75">16m² • 2 khách</div>
+                                    <div class="text-accent fw-bold mt-2">800.000đ/đêm</div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <h5 class="mb-3"><span class="badge bg-accent me-2">3</span>Dịch vụ ẩm thực & Hoạt động</h5>
+                        <div class="d-flex flex-column gap-2">
+                            <label class="p-3 bg-white rounded-2 border d-flex justify-content-between align-items-center cursor-pointer">
+                                <div>
+                                    <input class="form-check-input me-2 addon-option" type="checkbox" value="350000" data-per-guest="true" data-label="Set BBQ Tối & Lẩu gà lá é" checked>
+                                    <span class="fw-medium">Set BBQ Tối & Lẩu gà lá é</span>
+                                    <div class="small text-muted ms-4">Đã gồm bếp than và dụng cụ</div>
+                                </div>
+                                <span class="fw-bold text-accent small">+350.000đ/khách</span>
+                            </label>
+
+                            <label class="p-3 bg-white rounded-2 border d-flex justify-content-between align-items-center cursor-pointer">
+                                <div>
+                                    <input class="form-check-input me-2 addon-option" type="checkbox" value="250000" data-per-guest="true" data-label="Chèo SUP đón bình minh">
+                                    <span class="fw-medium">Chèo Sup đón bình minh</span>
+                                    <div class="small text-muted ms-4">Kèm áo phao và huấn luyện viên</div>
+                                </div>
+                                <span class="fw-bold text-accent small">+250.000đ/khách</span>
+                            </label>
+
+                            <label class="p-3 bg-white rounded-2 border d-flex justify-content-between align-items-center cursor-pointer">
+                                <div>
+                                    <input class="form-check-input me-2 addon-option" type="checkbox" value="200000" data-per-guest="false" data-label="Gói đốt lửa trại & Khoai bắp nướng">
+                                    <span class="fw-medium">Gói đốt lửa trại riêng & Khoai bắp nướng</span>
+                                    <div class="small text-muted ms-4">Tính trọn gói cho cả lều - Củi thông khô và loa Acoustic</div>
+                                </div>
+                                <span class="fw-bold text-accent small">+200.000đ/gói</span>
+                            </label>
+
+                            <label class="p-3 bg-white rounded-2 border d-flex justify-content-between align-items-center cursor-pointer">
+                                <div>
+                                    <input class="form-check-input me-2 addon-option" type="checkbox" value="180000" data-per-guest="true" data-label="Thiền chuông xoay & Trà thảo mộc">
+                                    <span class="fw-medium">Thiền chuông xoay & Trà thảo mộc sáng</span>
+                                    <div class="small text-muted ms-4">60 phút thư giãn tái tạo năng lượng</div>
+                                </div>
+                                <span class="fw-bold text-accent small">+180.000đ/khách</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cột xem trước bên phải -->
+                <div class="col-lg-5">
+                    <div class="card border-0 rounded-2 overflow-hidden sticky-top shadow-sm" style="top: 90px;">
+                        <img src="images/tent-yurt.jpg" id="previewTentImg" class="card-img-top" style="height: 240px; object-fit: cover;" alt="Xem trước mẫu lều">
+                        
+                        <div class="card-body p-4 bg-forest text-white">
+                            <span class="badge bg-accent mb-2" id="previewLocation">Tà Xùa Cloud Camp</span>
+                            <h4 class="card-title mb-2" id="previewTentName">Lều Mông Cổ (Yurt)</h4>
+                            <p class="small text-white-50 mb-3" id="previewTentDesc">
+                                Không gian tròn rộng 28m², trần cao thoáng, giường King size và cửa sổ ngắm mây.
+                            </p>
+
+                            <div class="border-top border-secondary pt-3 mb-3 small">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="text-white-50">Thời gian & Khách:</span>
+                                    <span id="previewMeta">1 đêm • 2 khách</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="text-white-50">Chi phí thuê lều:</span>
+                                    <span id="previewTentPrice">1.200.000đ</span>
+                                </div>
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="text-white-50">Dịch vụ đi kèm:</span>
+                                    <span id="previewAddonPrice">700.000đ</span>
+                                </div>
+                            </div>
+
+                            <div class="d-flex justify-content-between align-items-center border-top border-secondary pt-3 mb-4">
+                                <span class="small">Tổng chi phí dự kiến:</span>
+                                <span class="fs-3 fw-bold text-accent" id="previewTotalPrice">1.900.000đ</span>
+                            </div>
+
+                            <button type="button" id="savePackageBtn" class="btn btn-accent w-100 py-3 fw-semibold">
+                                Chuyển sang đặt gói này <i class="bi bi-arrow-right ms-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL XEM LỊCH TRÌNH -->
+    <div class="modal fade" id="campDetailModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content rounded-2 border-0 overflow-hidden">
+                <div class="modal-header bg-forest text-white border-0">
+                    <h5 class="modal-title" id="modalCampTitle">Tên khu Glamping</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4 bg-cream">
+                    <img src="" id="modalCampImg" class="w-100 rounded-2 mb-3" style="height: 260px; object-fit: cover;" alt="">
+                    <p id="modalCampDesc" class="text-secondary small"></p>
+                    <h6 class="fw-bold text-forest mt-3"><i class="bi bi-clock-history text-accent me-2"></i>Lịch trình 2 Ngày 1 Đêm gợi ý:</h6>
+                    <ul class="small text-secondary mb-0" id="modalCampSchedule"></ul>
+                </div>
+                <div class="modal-footer bg-white">
+                    <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal">Đóng</button>
+                    <button type="button" class="btn btn-accent btn-sm px-3" id="btnSelectCampFromModal">Thiết kế gói cho điểm này</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-forest text-white py-4 text-center small">
+        <div class="container text-white-50">
+            © 2026 CHILL SPACE | MÂY & RỪNG — Đồ án môn Thiết kế Web (COMP1802).
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,393 @@
+/* =========================================================
+   BẢNG MÀU ĐỒNG BỘ VỚI LOGO CHILL SPACE | MÂY & RỪNG
+   ========================================================= */
+   :root {
+    --bg-cream: #FBF9F5;           /* Trắng kem nhẹ */
+    --bg-cream-dark: #EFECE6;      /* Kem xám giữ chỗ ảnh */
+    --color-forest: #1F332D;       /* Xanh thông đậm */
+    --color-forest-light: #2E473F; /* Xanh thông nhạt hơn cho card */
+    --color-wood: #5C4033;         /* Nâu gỗ */
+    --color-accent: #E59838;       /* Vàng nắng mật ong (thay cho black) */
+    --color-accent-hover: #C97E22; /* Vàng đậm khi di chuột */
+    --text-dark: #1E2422;
+    --font-heading: 'Signika', serif;
+    --font-script: 'Caveat', cursive;
+    --font-body: 'Be Vietnam Pro', sans-serif;
+
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--text-dark);
+    background-color: var(--bg-cream);
+    line-height: 1.65;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+.bg-cream { background-color: var(--bg-cream); }
+.bg-forest { background-color: var(--color-forest); }
+.bg-accent { background-color: var(--color-accent) !important; }
+.text-accent { color: var(--color-accent) !important; }
+.text-forest { color: var(--color-forest) !important; }
+.section-padding { padding: 80px 0; }
+.max-w-700 { max-width: 700px; }
+.cursor-pointer { cursor: pointer; }
+
+/* Khung giữ chỗ ảnh để không vỡ bố cục khi chưa thêm ảnh */
+img {
+    background-color: var(--bg-cream-dark);
+}
+.img-placeholder-box {
+    width: 100%;
+    min-height: 350px;
+    object-fit: cover;
+}
+
+/* Nút bấm tiết chế, gọn gàng */
+.btn-accent {
+    background-color: var(--color-accent);
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    transition: background-color 0.25s ease;
+}
+.btn-accent:hover {
+    background-color: var(--color-accent-hover);
+    color: #fff;
+}
+
+.btn-forest {
+    background-color: var(--color-forest);
+    color: #fff;
+    border-radius: 3px;
+    transition: background-color 0.25s ease;
+}
+.btn-forest:hover {
+    background-color: var(--color-accent);
+    color: #fff;
+}
+
+.btn-outline-forest {
+    border: 1px solid var(--color-forest);
+    color: var(--color-forest);
+    border-radius: 3px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+.btn-outline-forest:hover {
+    background-color: var(--color-forest);
+    color: #fff;
+}
+
+/* =========================================================
+   1. HEADER, LOGO & NAVBAR
+   ========================================================= */
+.site-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.top-bar {
+    background-color: rgba(24, 32, 28, 0.55);
+    color: #fff;
+    font-size: 0.72rem;
+    letter-spacing: 1px;
+    padding: 7px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.top-bar a {
+    color: #fff;
+    transition: color 0.2s;
+}
+.top-bar a:hover { color: var(--color-accent); }
+
+.custom-navbar {
+    padding: 16px 0;
+    transition: all 0.3s ease;
+}
+
+.custom-navbar.scrolled {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-forest);
+    padding: 10px 0;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.18);
+}
+
+/* Hiển thị Logo tròn + Tên thương hiệu CHILL SPACE | MÂY & RỪNG */
+.brand-logo-img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--color-accent);
+    background-color: #fff;
+}
+
+.brand-text-group {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.brand-main {
+    font-family: var(--font-script);
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    letter-spacing: 0.5px;
+}
+
+.brand-sub {
+    font-family: var(--font-body);
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #F3C69F;
+}
+
+.nav-menu-center .nav-link {
+    color: #fff !important;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    padding: 8px 4px !important;
+}
+.nav-menu-center .nav-link:hover,
+.nav-menu-center .nav-link.active {
+    color: var(--color-accent) !important;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -4px;
+    right: -8px;
+    background-color: var(--color-accent);
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-square-accent {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background-color: var(--color-accent);
+    color: #fff;
+    border-radius: 3px;
+    transition: background-color 0.25s;
+}
+.btn-square-accent:hover {
+    background-color: var(--color-accent-hover);
+    color: #fff;
+}
+.pinyon-script-regular {
+    font-family: "Pinyon Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+/* =========================================================
+   2. HERO BANNER & THANH TÌM KIẾM
+   ========================================================= */
+.hero-section {
+    position: relative;
+    min-height: 90vh;
+    background-color: #24302A;
+    display: flex;
+    align-items: center;
+    padding-top: 145px;
+    padding-bottom: 70px;
+}
+
+.hero-bg-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(20, 28, 24, 0.58) 0%, rgba(20, 28, 24, 0.35) 50%, rgba(20, 28, 24, 0.65) 100%);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+}
+
+.hero-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 4;
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 2rem;
+    padding: 15px;
+    transition: color 0.2s;
+}
+.hero-arrow:hover {
+    color: var(--color-accent);
+}
+.hero-prev { left: 20px; }
+.hero-next { right: 20px; }
+
+.hero-script-wrapper {
+    max-width: 720px;
+    margin: 0 auto -10px auto;
+    text-align: left;
+    padding-left: 10%;
+}
+.hero-script-text {
+    font-family: var(--font-script);
+    font-size: clamp(2.1rem, 4vw, 3rem);
+    color: var(--color-accent);
+    display: inline-block;
+    transform: rotate(-4deg);
+}
+
+.hero-title {
+    font-size: clamp(2.6rem, 5.5vw, 4.5rem);
+    line-height: 1.12;
+    margin-bottom: 16px;
+}
+
+.hero-desc {
+    max-width: 630px;
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 50px;
+}
+
+.hero-search-box {
+    max-width: 940px;
+    background-color: #FFFFFF;
+    border-radius: 3px;
+    padding: 6px 8px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.search-input-text {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    color: #444;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.search-submit-btn {
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+@media (min-width: 768px) {
+    .border-start-md {
+        border-left: 1px solid #EAE4DA !important;
+    }
+}
+
+/* =========================================================
+   3. CÁC SECTION NỘI DUNG & CARD
+   ========================================================= */
+.section-tag {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--color-accent);
+}
+
+.section-title {
+    font-family: 'Signika', sans-serif;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    color: var(--color-forest);
+    line-height: 1.25;
+}
+
+.experience-badge {
+    position: absolute;
+    bottom: -15px;
+    right: -12px;
+    background-color: #FFFFFF;
+    padding: 16px 22px;
+    border-radius: 4px;
+    border-left: 4px solid var(--color-accent);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.weather-tab {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+    padding: 7px 20px;
+    font-size: 0.9rem;
+}
+.weather-tab:hover,
+.weather-tab.active {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: #fff;
+}
+
+.weather-card {
+    background-color: var(--color-forest-light);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stat-box {
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.camp-card {
+    background-color: #FFFFFF;
+    border-radius: 4px;
+    transition: transform 0.25s ease;
+}
+.camp-card:hover {
+    transform: translateY(-5px);
+}
+
+.camp-card .card-img-top {
+    height: 210px;
+    object-fit: cover;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+.footer-links a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+.footer-links a:hover {
+    color: var(--color-accent);
+}

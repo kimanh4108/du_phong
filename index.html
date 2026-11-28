@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MÂY & RỪNG | Du Lịch Chữa Lành & Glamping Cao Cấp</title>
+
+    <!-- Google Fonts: Great Vibes (Chữ viết tay thư pháp giống ảnh mẫu), Cormorant Garamond (Tiêu đề), Be Vietnam Pro (Nội dung) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Signika:wght@300..700&display=swap" rel="stylesheet">
+
+
+    <!-- Bootstrap 5 CSS & Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+
+    <style>
+        /* Kiểu chữ viết tay thư pháp lớn nổi bật cho "Chạm vào mây rừng" */
+        .hero-script-text,
+        #heroScript {
+            font-family: 'Great Vibes', cursive !important;
+            font-weight: 400 !important;
+            font-size: clamp(3.6rem, 90px, 6rem) !important;
+            letter-spacing: 1.5px;
+            line-height: 1.2;
+            color: #FAF7F2;
+            text-shadow: 0 3px 14px rgba(0, 0, 0, 0.45);
+            display: inline-block;
+        }
+
+        /* Dòng phụ "giữa đại ngàn" nhỏ gọn, tinh tế bên dưới giống dòng phụ trong ảnh mẫu */
+        .hero-title,
+        #heroMainTitle {
+            font-size: clamp(1.1rem, 2.2vw, 1.65rem) !important;
+            font-weight: 400 !important;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-top: 0.4rem;
+            margin-bottom: 1.25rem;
+            color: rgba(250, 247, 242, 0.92);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. TOP BAR & NAVBAR TRONG SUỐT GIỐNG MẪU -->
+    <header class="site-header">
+        <!-- Thanh Top-bar mỏng trên cùng -->
+        <div class="top-bar d-none d-md-block">
+            <div class="container d-flex justify-content-between align-items-center">
+                <div class="top-left d-flex align-items-center gap-3">
+                    <span class="opacity-75">FOLLOW US:</span>
+                    <a href="https://www.instagram.com/chillspace.healing?avpt=bG1vYnhlbGxueHdq&utm_source=qr"><i class="bi bi-instagram"></i></a>
+                    <a href="https://www.facebook.com/share/1Sg2F72oWm/"><i class="bi bi-facebook"></i></a>
+                    <a href="https://www.tiktok.com/@chillspace.healing"><i class="bi bi-tiktok"></i></a>
+                    <span class="ms-3"><i class="bi bi-telephone-fill me-1"></i> 1900 6868</span>
+                </div>
+                <div class="top-right">
+                    <a href="contact.html" class="text-white text-decoration-none fw-semibold">ĐẶT LỀU NGAY</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Thanh Menu chính -->
+        <nav class="navbar navbar-expand-lg navbar-dark custom-navbar" id="mainNavbar">
+            <div class="container">
+                <!-- Logo có khung vuông điểm nhấn ở chữ cái đầu giống mẫu -->
+                <a class="navbar-brand brand-logo d-flex align-items-center" href="index.html">
+                    <span class="logo-square"></span><span class="logo-text">CHILL SPACE | Mây & Rừng</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu chữ in hoa căn giữa -->
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav gap-lg-4 text-uppercase nav-menu-center">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Trang chủ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">Câu chuyện</a></li>
+                        <li class="nav-item"><a class="nav-link" href="products.html">Điểm cắm trại</a></li>
+                        <li class="nav-item"><a class="nav-link" href="products.html#custom-package">Thiết kế gói lều</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Liên hệ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cụm icon bên phải: Giỏ gói lều + Kính lúp + Ô vuông menu màu cam đất -->
+                <div class="d-none d-lg-flex align-items-center gap-3 nav-right-tools">
+                    <a href="contact.html" class="text-white position-relative fs-5" title="Gói lều đã chọn">
+                        <i class="bi bi-bag"></i>
+                        <span class="cart-badge">1</span>
+                    </a>
+                    <a href="products.html" class="text-white fs-5" title="Tìm kiếm">
+                        <i class="bi bi-search"></i>
+                    </a>
+                    <a href="products.html#custom-package" class="btn-square-accent" title="Thiết kế gói lều">
+                        <i class="bi bi-list fs-5"></i>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 2. HERO BANNER SLIDER & THANH TÌM KIẾM TRẮNG BÊN TRONG -->
+    <section class="hero-section">
+        <!-- [THAY ẢNH BANNER TẠI ĐÂY]: Chèn trực tiếp link hoặc file ảnh của bạn -->
+        <img src="banner.jpg" alt="Banner Du Lịch Chữa Lành" class="hero-bg-img">
+        <div class="hero-overlay"></div>
+
+        <!-- 2 nút mũi tên trái / phải giống ảnh mẫu -->
+        
+        <button class="hero-arrow hero-next d-none d-md-flex" type="button" aria-label="Slide sau">
+            
+        </button>
+
+        <div class="container hero-content text-center text-white">
+            <!-- Dòng 1: Chữ viết tay thư pháp lớn -->
+            <div class="hero-script-wrapper">
+                <span class="hero-script-text" id="heroScript">Chạm vào mây rừng</span>
+            </div>
+            <!-- Dòng 2: Dòng phụ nhỏ gọn bên dưới -->
+            <h1 class="hero-title" id="heroMainTitle">giữa đại ngàn</h1>
+            <p class="hero-desc mx-auto">
+                Một hành trình ngàn dặm bắt đầu từ bước chân đầu tiên. Hãy tạm gác lại âu lo để hòa mình vào biển mây và rừng thông nguyên bản.
+            </p>
+
+            <!-- Thanh tìm kiếm nền trắng 4 cột nằm gọn bên trong mép dưới Banner -->
+            <form id="quickSearchForm" class="hero-search-box mx-auto text-start shadow-lg">
+                <div class="row g-0 align-items-center">
+                    <!-- Ô 1: Điểm đến -->
+                    <div class="col-md-3 search-col">
+                        <div class="d-flex align-items-center px-3 py-2">
+                            <i class="bi bi-geo-alt-fill text-accent me-2"></i>
+                            <select class="form-select border-0 shadow-none p-0 search-input-text" id="searchLocation">
+                                <option value="all">ĐIỂM ĐẾN?</option>
+                                <option value="ta-xua">Tà Xùa – Sơn La</option>
+                                <option value="lac-duong">Lạc Dương – Đà Lạt</option>
+                                <option value="bao-loc">Bảo Lộc – Lâm Đồng</option>
+                                <option value="tri-an">Hồ Trị An – Đồng Nai</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Ô 2: Thời gian -->
+                    <div class="col-md-3 search-col border-start-md">
+                        <div class="d-flex align-items-center px-3 py-2">
+                            <i class="bi bi-calendar3 text-accent me-2"></i>
+                            <input type="text" onfocus="(this.type='date')" onblur="(this.type='text')" placeholder="KHI NÀO?" class="form-control border-0 shadow-none p-0 search-input-text" id="searchDate">
+                        </div>
+                    </div>
+
+                    <!-- Ô 3: Loại hình -->
+                    <div class="col-md-4 search-col border-start-md">
+                        <div class="d-flex align-items-center px-3 py-2">
+                            <i class="bi bi-flag-fill text-accent me-2"></i>
+                            <select class="form-select border-0 shadow-none p-0 search-input-text" id="searchType">
+                                <option value="all">LOẠI HÌNH TRẢI NGHIỆM</option>
+                                <option value="san-may">Săn mây đỉnh núi</option>
+                                <option value="rung-thong">Nghỉ dưỡng rừng thông</option>
+                                <option value="ven-ho">Cắm trại & Chèo SUP ven hồ</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Ô 4: Nút Tìm Ngay -->
+                    <div class="col-md-2 p-2">
+                        <button type="submit" class="btn btn-accent w-100 py-3 fw-bold text-uppercase search-submit-btn">
+                            TÌM NGAY
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- 3. TRIẾT LÝ CHỮA LÀNH -->
+    <section class="section-padding bg-cream">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="about-img-box position-relative">
+                        
+                        <!-- [THAY ẢNH TẠI ĐÂY - VỊ TRÍ 1]: Ảnh giới thiệu không gian cắm trại (Gợi ý tỷ lệ 4:3, VD: 800x600px) -->
+                        <img src="images/about-camp.jpg" alt="Không gian Glamping rừng thông" class="img-fluid rounded-4 shadow img-placeholder-box">
+                        
+                        <div class="experience-badge shadow">
+                            <span class="fs-2 fw-bold text-accent d-block">100%</span>
+                            <span class="small">Thân thiện với thiên nhiên<br>Leave No Trace</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <span class="section-tag">Về Chill space | Mây & rừng</span>
+                    <h2 class="section-title mt-2 mb-4">Cắm Trại Không Dấu Chân – Tiện Nghi Như Ở Nhà</h2>
+                    <p class="text-secondary mb-3">
+                        Khác với những chuyến đi du lịch ồn ào, Glamping tại <strong>Mây & Rừng</strong> mang đến sự cân bằng hoàn hảo giữa thiên nhiên hoang sơ và tiện nghi nghỉ dưỡng chuẩn mực: nệm êm, chăn ấm, đèn vàng ấm áp và những bữa tiệc BBQ giữa rừng.
+                    </p>
+                    <p class="text-secondary mb-4">
+                        Chúng tôi cam kết vận hành theo nguyên tắc <em>"Không để lại dấu chân"</em>, sử dụng vật liệu tái chế và hạn chế tối đa rác thải nhựa tại tất cả các điểm cắm trại.
+                    </p>
+                    <div class="row g-3 mb-4">
+                        <div class="col-6">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="bi bi-check-circle-fill text-accent fs-5"></i>
+                                <span class="fw-medium">Lều cách nhiệt cao cấp</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="bi bi-check-circle-fill text-accent fs-5"></i>
+                                <span class="fw-medium">Ẩm thực bản địa tươi sạch</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="bi bi-check-circle-fill text-accent fs-5"></i>
+                                <span class="fw-medium">Thiền & Acoustic tối</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center gap-2">
+                                <i class="bi bi-check-circle-fill text-accent fs-5"></i>
+                                <span class="fw-medium">Tự thiết kế gói trải nghiệm</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="about.html" class="btn btn-outline-forest rounded-pill px-4 py-2">Khám phá câu chuyện của chúng tôi</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. TRA CỨU THỜI TIẾT & MÙA SĂN MÂY -->
+    <section class="section-padding bg-forest text-white">
+        <div class="container">
+            <div class="text-center max-w-700 mx-auto mb-5">
+                <span class="section-tag text-accent">Dữ liệu thực tế cho chuyến đi</span>
+                <h2 class="section-title text-white mt-2">Tra Cứu Nhiệt Độ & Tỷ Lệ Săn Mây</h2>
+                <p class="text-white-50">Chọn điểm đến bên dưới để xem gợi ý khung giờ săn mây và điều kiện thời tiết lý tưởng nhất.</p>
+            </div>
+
+            <div class="d-flex flex-wrap justify-content-center gap-2 mb-4" id="weatherTabs">
+                <button class="btn weather-tab active" data-place="taxua">Đỉnh Tà Xùa</button>
+                <button class="btn weather-tab" data-place="lacduong">Rừng thông Lạc Dương</button>
+                <button class="btn weather-tab" data-place="baoloc">Đồi chè Bảo Lộc</button>
+                <button class="btn weather-tab" data-place="trian">Hồ Trị An</button>
+            </div>
+
+            <div class="weather-card rounded-4 p-4 p-md-5" id="weatherDisplay">
+                <div class="row align-items-center g-4">
+                    <div class="col-md-5 border-end-md border-secondary">
+                        <span class="badge bg-accent mb-2" id="wSeason">Mùa săn mây đẹp: Tháng 10 – Tháng 4</span>
+                        <h3 class="h2 mb-2" id="wTitle">Tà Xùa – Thiên Đường Mây Tây Bắc</h3>
+                        <p class="text-white-50 mb-0" id="wDesc">Độ cao 2.865m, biển mây dày đặc vào sáng sớm khi nhiệt độ giảm sâu ban đêm và nắng nhẹ lúc bình minh.</p>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="row g-3 text-center">
+                            <div class="col-4">
+                                <div class="stat-box p-3 rounded-3">
+                                    <i class="bi bi-cloud-sun fs-2 text-accent"></i>
+                                    <div class="fs-3 fw-bold mt-1" id="wCloudRate">88%</div>
+                                    <div class="small text-white-50">Tỷ lệ săn mây</div>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-box p-3 rounded-3">
+                                    <i class="bi bi-thermometer-half fs-2 text-accent"></i>
+                                    <div class="fs-3 fw-bold mt-1" id="wTemp">11°C - 19°C</div>
+                                    <div class="small text-white-50">Nhiệt độ ngày/đêm</div>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-box p-3 rounded-3">
+                                    <i class="bi bi-sunrise fs-2 text-accent"></i>
+                                    <div class="fs-3 fw-bold mt-1" id="wGoldenHour">05:30</div>
+                                    <div class="small text-white-50">Giờ vàng đón nắng</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CÁC KHU GLAMPING NỔI BẬT -->
+    <section class="section-padding bg-cream">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-5">
+                <div>
+                    <span class="section-tag">Điểm đến chọn lọc</span>
+                    <h2 class="section-title mt-2 mb-0">Các Khu Cắm Trại Nổi Bật</h2>
+                </div>
+                <a href="products.html" class="btn btn-outline-forest rounded-pill mt-3 mt-md-0">
+                    Xem tất cả & Tự mix gói lều <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+            </div>
+
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card camp-card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="position-relative">
+                            <!-- [THAY ẢNH TẠI ĐÂY - VỊ TRÍ 2]: Ảnh khu Tà Xùa (Gợi ý tỷ lệ ngang 4:3) -->
+                            <img src="ta_xua.jpg" class="card-img-top" alt="Tà Xùa Cloud Camp">
+                            <span class="badge bg-forest position-absolute top-0 start-0 m-3">Săn mây</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="small text-muted mb-1"><i class="bi bi-geo-alt text-accent"></i> Bắc Yên, Sơn La</div>
+                            <h5 class="card-title">Tà Xùa Cloud Camp</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Lều Mông Cổ view trực diện sống lưng khủng long, săn biển mây ngay trước cửa lều.</p>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <div>
+                                    <span class="small text-muted d-block">Từ</span>
+                                    <strong class="text-accent fs-5">1.250.000đ</strong><span class="small text-muted">/đêm</span>
+                                </div>
+                                <a href="products.html" class="btn btn-sm btn-forest rounded-pill px-3">Chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card camp-card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="position-relative">
+                            <!-- [THAY ẢNH TẠI ĐÂY - VỊ TRÍ 3]: Ảnh khu Lạc Dương (Gợi ý tỷ lệ ngang 4:3) -->
+                            <img src="lac_duong.jpg" class="card-img-top" alt="Lạc Dương Pine Camp">
+                            <span class="badge bg-forest position-absolute top-0 start-0 m-3">Rừng thông</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="small text-muted mb-1"><i class="bi bi-geo-alt text-accent"></i> Lạc Dương, Lâm Đồng</div>
+                            <h5 class="card-title">Lạc Dương Pine Valley</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Ẩn mình giữa rừng thông nguyên sinh cách Đà Lạt 15km, không gian tĩnh lặng tuyệt đối.</p>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <div>
+                                    <span class="small text-muted d-block">Từ</span>
+                                    <strong class="text-accent fs-5">1.450.000đ</strong><span class="small text-muted">/đêm</span>
+                                </div>
+                                <a href="products.html" class="btn btn-sm btn-forest rounded-pill px-3">Chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card camp-card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="position-relative">
+                            <!-- [THAY ẢNH TẠI ĐÂY - VỊ TRÍ 4]: Ảnh khu Bảo Lộc (Gợi ý tỷ lệ ngang 4:3) -->
+                            <img src="bao_loc.jpg" class="card-img-top" alt="Bảo Lộc Tea Hill">
+                            <span class="badge bg-forest position-absolute top-0 start-0 m-3">Đồi chè & Suối</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="small text-muted mb-1"><i class="bi bi-geo-alt text-accent"></i> Bảo Lộc, Lâm Đồng</div>
+                            <h5 class="card-title">Bảo Lộc Misty Hill</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Thức dậy bên tiếng suối chảy róc rách và thưởng thức trà Oolong ấm giữa đồi sương.</p>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <div>
+                                    <span class="small text-muted d-block">Từ</span>
+                                    <strong class="text-accent fs-5">1.100.000đ</strong><span class="small text-muted">/đêm</span>
+                                </div>
+                                <a href="products.html" class="btn btn-sm btn-forest rounded-pill px-3">Chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card camp-card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                        <div class="position-relative">
+                            <!-- [THAY ẢNH TẠI ĐÂY - VỊ TRÍ 5]: Ảnh khu Hồ Trị An (Gợi ý tỷ lệ ngang 4:3) -->
+                            <img src="ho_tri_an.jpg" class="card-img-top" alt="Trị An Lake Camp">
+                            <span class="badge bg-forest position-absolute top-0 start-0 m-3">Ven hồ</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="small text-muted mb-1"><i class="bi bi-geo-alt text-accent"></i> Vĩnh Cửu, Đồng Nai</div>
+                            <h5 class="card-title">Trị An Lakeside Retreat</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Chỉ cách TP.HCM 2 giờ di chuyển, lý tưởng cho chèo SUP ngắm hoàng hôn cuối tuần.</p>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <div>
+                                    <span class="small text-muted d-block">Từ</span>
+                                    <strong class="text-accent fs-5">950.000đ</strong><span class="small text-muted">/đêm</span>
+                                </div>
+                                <a href="products.html" class="btn btn-sm btn-forest rounded-pill px-3">Chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FOOTER -->
+    <footer class="bg-forest text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4 pb-4 border-bottom border-secondary">
+                <div class="col-lg-4">
+                    <a class="navbar-brand brand-logo text-white fs-4" href="index.html">
+                        <i class="bi bi-tree-fill me-2 text-accent"></i>MÂY & RỪNG
+                    </a>
+                    <p class="text-white-50 mt-3">
+                        Hệ thống khu cắm trại cao cấp & du lịch chữa lành bền vững. Nơi bạn tìm lại sự tĩnh tại giữa thiên nhiên Việt Nam.
+                    </p>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h6 class="text-uppercase fw-bold mb-3 text-accent">Khám phá</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="index.html">Trang chủ</a></li>
+                        <li><a href="about.html">Triết lý chữa lành</a></li>
+                        <li><a href="products.html">Khu Glamping</a></li>
+                        <li><a href="contact.html">Liên hệ đặt chỗ</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h6 class="text-uppercase fw-bold mb-3 text-accent">Điểm đến</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="products.html">Tà Xùa – Sơn La</a></li>
+                        <li><a href="products.html">Lạc Dương – Đà Lạt</a></li>
+                        <li><a href="products.html">Bảo Lộc – Lâm Đồng</a></li>
+                        <li><a href="products.html">Hồ Trị An – Đồng Nai</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="text-uppercase fw-bold mb-3 text-accent">Kết nối</h6>
+                    <p class="small text-white-50 mb-2"><i class="bi bi-geo-alt me-2"></i>280 An Dương Vương, Q.5, TP.HCM</p>
+                    <p class="small text-white-50 mb-2"><i class="bi bi-telephone me-2"></i>1900 6868 (08:00 - 21:00)</p>
+                    <p class="small text-white-50"><i class="bi bi-envelope me-2"></i>hello@mayvarung.vn</p>
+                </div>
+            </div>
+            <div class="text-center pt-3 small text-white-50">
+                © 2026 Mây & Rừng Glamping — Đồ án môn Thiết kế Web (COMP1802).
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle & jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
